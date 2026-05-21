@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prediction Results</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 50px; line-height: 1.6; background-color: #f4f4f4; }
+        .container { background: white; padding: 30px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        h1 { color: #333; }
+        table { border-collapse: collapse; width: 100%; margin-top: 20px; }
+        th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+        th { background-color: #f2f2f2; }
+        .btn { background-color: #28a745; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; display: inline-block; margin-top: 20px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Prediction Results</h1>
+        <p>Below are the predicted risk categories for your uploaded data.</p>
+        <div style="overflow-x:auto;">
+            {{ tables[0]|safe }}
+        </div>
+        <br>
+        <a href="/download/{{ filename }}" class="btn">Download Results CSV</a>
+        <a href="/" class="btn" style="background-color: #6c757d;">Upload New File</a>
+    </div>
+</body>
+</html>

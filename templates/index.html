@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Credit Risk Assessment Tool</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 50px; line-height: 1.6; background-color: #f4f4f4; }
+        .container { background: white; padding: 30px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        h1 { color: #333; }
+        .btn { background-color: #007bff; color: white; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer; }
+        .btn:hover { background-color: #0056b3; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Credit Risk Assessment Tool</h1>
+        <p>Welcome, Zaid Sharif. Upload a CSV file with customer financial data to predict their risk category (P1-P4).</p>
+        <p>Required columns: Age, NetMonthlyIncome, Credit_Score, Total_TL, Tot_Missed_Pmnt, CC_utilization, Time_With_Curr_Empr</p>
+        <form action="/predict" method="post" enctype="multipart/form-data">
+            <input type="file" name="file" accept=".csv" required>
+            <br><br>
+            <input type="submit" value="Predict Risk Categories" class="btn">
+        </form>
+    </div>
+</body>
+</html>
